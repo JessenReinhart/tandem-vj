@@ -37,6 +37,12 @@ function savePendingQueue() {
   try { localStorage.setItem(QUEUE_KEY, JSON.stringify(pendingOps)); } catch {}
 }
 
+export function clearPendingQueue() {
+  pendingOps = {};
+  savePendingQueue();
+  updateSyncBadge();
+}
+
 export function getCustomStoredFirebaseConfig() {
   try {
     const raw = localStorage.getItem(CUSTOM_FB_KEY);
