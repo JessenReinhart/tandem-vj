@@ -1,4 +1,4 @@
-const CACHE_NAME = 'tandem-vj-v1';
+const CACHE_NAME = 'tandem-vj-v2';
 
 const PRECACHE_URLS = [
   '/',
@@ -9,6 +9,38 @@ const PRECACHE_URLS = [
   '/icons/icon-maskable-192.png',
   '/icons/icon-maskable-512.png',
   '/icons/apple-touch-icon.png',
+  '/css/components.css',
+  '/css/layout.css',
+  '/css/overlays.css',
+  '/css/tokens.css',
+  '/js/main.js',
+  '/js/components/add-exercise-sheet.js',
+  '/js/components/countdown.js',
+  '/js/components/edit-time-sheet.js',
+  '/js/components/exercise-detail-sheet.js',
+  '/js/components/idle-watchdog.js',
+  '/js/components/partner-banner.js',
+  '/js/components/rest-timer.js',
+  '/js/components/share-card.js',
+  '/js/components/sheet.js',
+  '/js/components/strength-chart.js',
+  '/js/components/toast.js',
+  '/js/config/constants.js',
+  '/js/config/firebase-config.js',
+  '/js/core/firebase-sync.js',
+  '/js/core/navigation.js',
+  '/js/core/state.js',
+  '/js/data/exercises.js',
+  '/js/data/seed.js',
+  '/js/engine/rig-renderer.js',
+  '/js/engine/rig-scheduler.js',
+  '/js/utils/clipboard.js',
+  '/js/utils/format.js',
+  '/js/utils/math.js',
+  '/js/views/duo-view.js',
+  '/js/views/form-lab-view.js',
+  '/js/views/progress-view.js',
+  '/js/views/train-view.js',
 ];
 
 self.addEventListener('install', (event) => {
